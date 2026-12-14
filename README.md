@@ -1,10 +1,11 @@
-# WA VM — WhatsApp di VM Linux
+# WA VM Muse — WhatsApp khusus VM Muse
 
-Aplikasi WhatsApp yang berjalan di VM/server Linux memakai
+Aplikasi WhatsApp yang berjalan di VM Muse (VM/server Linux) memakai
 [Baileys](https://github.com/WhiskeySockets/Baileys). Sekali pairing,
 layanan tetap terhubung di latar: pesan masuk dicatat, pesan keluar
-dikirim lewat CLI atau HTTP localhost. Cocok untuk VM kecil, VPS, atau
-komputer yang menyala terus.
+dikirim lewat CLI atau HTTP localhost. Dibuat khusus untuk VM Muse;
+tetap bisa jalan di VM kecil, VPS, atau komputer Linux yang menyala
+terus.
 
 > **Bukan API resmi Meta.** Ini klien WhatsApp Web tidak resmi. Pakai
 > hanya untuk nomor milikmu sendiri, jangan spam/kirim massal — nomor
@@ -32,8 +33,8 @@ komputer yang menyala terus.
 ## Pasang & jalankan
 
 ```bash
-git clone https://github.com/arvanstia/wa-vm.git
-cd wa-vm
+git clone https://github.com/arvanstia/wa-vm-muse.git
+cd wa-vm-muse
 npm install
 bash start.sh
 ```
