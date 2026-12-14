@@ -1,0 +1,15 @@
+# Kredensial sesi WhatsApp — JANGAN pernah ter-commit
+sesi/
+
+# Log pesan & layanan
+log/
+
+# Status dan info pairing saat jalan
+status.json
+pairing-info.json
+qr-info.json
+qr*.png
+wa.pid
+
+# Dependensi
+node_modules/
