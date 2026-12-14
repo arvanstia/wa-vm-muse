@@ -1,1 +1,26 @@
-{"author":"Arvanstia","dependencies":{"@whiskeysockets/baileys":"^7.2.2","https-proxy-agent":"^9.1.0","qrcode":"^1.5.4"},"description":"Aplikasi WhatsApp di VM Linux memakai Baileys: pairing code/QR, catat pesan masuk, kirim via CLI/HTTP localhost","engines":{"node":">=20"},"keywords":["whatsapp","baileys","linux","vm"],"license":"MIT","main":"wa.js","name":"wa-vm","scripts":{"start":"node wa.js"},"type":"module","version":"1.0.0"}
+{
+  "author": "Arvanstia",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.2",
+    "https-proxy-agent": "^9.1.0",
+    "qrcode": "^1.5.4"
+  },
+  "description": "Aplikasi WhatsApp khusus VM Muse (Linux) memakai Baileys: pairing code/QR, catat pesan masuk, kirim via CLI/HTTP localhost",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "linux",
+    "vm"
+  ],
+  "license": "MIT",
+  "main": "wa.js",
+  "name": "wa-vm-muse",
+  "scripts": {
+    "start": "node wa.js"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
